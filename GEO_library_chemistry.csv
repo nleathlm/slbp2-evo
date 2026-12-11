@@ -1,0 +1,17 @@
+accession,organism,n,selection,strategy,molecule,keywords,title
+GSE136005,Capra hircus,29,cDNA×29,RNA-Seq×29,total RNA×29,,Single-cell RNA-seq of the goat oocytes samples from high fertility gr
+GSE176344,Bos taurus,33,cDNA×33,RNA-Seq×33,total RNA×33,,Next Generation Sequencing of Oocyte and Associated Cumulus Cells Pool
+GSE199210,Bos taurus,38,cDNA×38,RNA-Seq×38,total RNA×38,,Tight gene co-expression between oocyte and surrounding cumulus is cri
+GSE242970,Bos taurus,40,cDNA×32; RANDOM×8,RNA-Seq×32; Bisulfite-Seq×8,polyA RNA×32; genomic DNA×8,,Single ooplasm biopsy RNA-Seq reveals important and distinct pathways 
+GSE200470,Canis lupus familiaris; Capra hircus; Ca,138,size fractionation×49; other×15; cDNA×74,miRNA-Seq×49; RIP-Seq×15; RNA-Seq×74,total RNA×88; polyA RNA×50,,Divergent composition and transposon-silencing activity of small RNAs 
+GSE234116,Sus scrofa,55,cDNA×55,RNA-Seq×55,cytoplasmic RNA×55,10x,Single-cell multi-omics profiling reveals key regulatory mechanisms th
+GSE237025,Homo sapiens,6,cDNA×6,RNA-Seq×6,total RNA×6,,Effect of VDR knockdown on the gene expression of K562 cells after 48h
+GSE237026,Sus scrofa,15,cDNA×15,RNA-Seq×15,polyA RNA×15,,RNA-sequencing of pig oocyte throughout meiotic maturation
+GSE168867,Sus scrofa,4,cDNA×4,RNA-Seq×4,total RNA×4,,Exposure to copper compromises the maturational competency of porcine 
+GSE270269,Ovis aries,26,cDNA×26,RNA-Seq×26,polyA RNA×26,polyA,RNA splicing and alternative polyadenylation profile during sheep zygo
+GSE297045,Sus scrofa,9,cDNA×9,RNA-Seq×9,total RNA×9,Oligo dT; total RNA,Unlocking Oocyte Potential: L-Asp's Protective Role Against Heat-Induc
+GSE348962,Vicugna pacos,8,cDNA×8,RNA-Seq×8,polyA RNA×8,,Single-cell RNA sequencing reveals molecular differences underlying me
+GSE137562,Rattus norvegicus,4,cDNA×4,RNA-Seq×4,polyA RNA×4,,Sirena1: The most abundant lncRNA in mouse oocytes brings together pos
+GSE236457,Cavia porcellus; Heterocephalus glaber; ,7,cDNA×7,RNA-Seq×7,total RNA×7,,Expression analysis suggests that DNMT3L is required for oocyte de nov
+GSE256514,Canis lupus familiaris,8,size fractionation×5; cDNA×3,ncRNA-Seq×5; RNA-Seq×3,total RNA×5; polyA RNA×3,,Divergent composition and transposon-silencing activity of small RNAs 
+GSE287856,Mus musculus; Rattus norvegicus,65,cDNA×65,RNA-Seq×65,polyA RNA×65,polyA,Single-cell RNA-seq Analyses of Oocytes and Zygotes Reveal Earlier Mat
