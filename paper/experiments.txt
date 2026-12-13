@@ -46,3 +46,8 @@ SLBP2 in oocytes (transcript, protein, localisation across maturation). Rozenn D
 Rescue in zebrafish. The slbp2 knockout exists (He et al. 2018, Jian-Fang Gui's lab). Asking whether cattle SLBP2 or a neognath-type variant rescues it would be a clean functional test, but it is a larger commitment with a group you have no link to.
 SLBP knockout in Spizellomyces. Informative, but slow, and only worth it once the 3′ end mapping shows what to look for.
 The GLD2-like enzyme. Lowest priority. It only matters if the mapping confirms polyadenylated stem-loop transcripts
+
+Minimal proteins bind. The bear or emu domain-only protein binds about as well as bovine SLBP2.
+The neognath variant doesn't. Cysteine in place of the first arginine of SRRSWD weakens or abolishes binding.
+A primate domain doesn't. A catarrhine domain with its replaced motif residues fails to bind. This would show that the primate loci scored as intact by frame are functionally dead, which is one of the more surprising claims in the paper.
+A SLIP1 pull-down. SLBP binds SLIP1 and SLBP2 does not. It is cheap to add alongside a gel-shift and converts the motif result from sequence to function.
