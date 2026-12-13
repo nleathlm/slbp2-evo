@@ -1,0 +1,910 @@
+species,group,SLBP2_status,n_genes_SLBP2_locus,n_pseudogenes_SLBP2_locus,n_genes_SLBP_locus,n_SLBP_family_genes_elsewhere,elsewhere_descriptions
+Lampetra fluviatilis,Lampreys and hagfish,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Lampetra planeri,Lampreys and hagfish,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Lethenteron reissneri,Lampreys and hagfish,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Petromyzon marinus,Lampreys and hagfish,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Eptatretus burgeri,Lampreys and hagfish,locus not assessable,0,0,0,0,
+Myxine glutinosa,Lampreys and hagfish,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein; oocyte-specific histone RNA stem-loop-binding protein 2
+Leucoraja erinaceus,Cartilaginous fish,SLBP2 gene in conserved locus,1,0,1,0,
+Heterodontus francisci,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Scyliorhinus canicula,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Callorhinchus milii,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Protopterus annectens,Lungfish and coelacanth,SLBP2 gene in conserved locus,1,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Latimeria chalumnae,Lungfish and coelacanth,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Acipenser ruthenus,Non-teleost ray-finned fish,locus not assessable,0,0,1,3,histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2-like
+Polyodon spathula,Non-teleost ray-finned fish,SLBP2 gene in conserved locus,1,0,2,0,
+Atractosteus spatula,Non-teleost ray-finned fish,SLBP2 gene in conserved locus,1,0,1,0,
+Lepisosteus oculatus,Non-teleost ray-finned fish,SLBP2 gene in conserved locus,1,0,1,0,
+Anguilla anguilla,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Anguilla rostrata,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Clupea harengus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Danio rerio,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Carassius auratus,Teleost fish,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Ctenopharyngodon idella,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Cyprinus carpio,Teleost fish,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2-like
+Astyanax mexicanus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Ictalurus punctatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Electrophorus electricus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Esox lucius,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Osmerus mordax,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Oncorhynchus gorbuscha,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Oncorhynchus keta,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Oncorhynchus kisutch,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,2,histone RNA hairpin-binding protein-like; stem-loop binding protein 2
+Oncorhynchus mykiss,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein
+Oncorhynchus nerka,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Salmo salar,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,oocyte-specific histone RNA stem-loop-binding protein 2-like
+Salmo trutta,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Salvelinus alpinus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Salvelinus fontinalis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Salvelinus namaycush,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Gadus morhua,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Fundulus heteroclitus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Poecilia reticulata,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,stem-loop histone mRNA binding protein
+Xiphophorus maculatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Xiphophorus hellerii,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Oryzias latipes,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Cyclopterus lumpus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Oreochromis niloticus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Haplochromis burtoni,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Astatotilapia calliptera,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Perca flavescens,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Perca fluviatilis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Pagrus pagrus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Sparus aurata,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Acanthopagrus latus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Lates calcarifer,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Notothenia coriiceps,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,3,histone RNA hairpin-binding protein-like
+Gymnodraco acuticeps,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,0,
+Thunnus albacares,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Thunnus thynnus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Thunnus maccoyii,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Xiphias gladius,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Paralichthys olivaceus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Platichthys flesus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pleuronectes platessa,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hippoglossus hippoglossus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Squalius cephalus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Ambystoma mexicanum,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Pleurodeles waltl,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Triturus cristatus,Amphibians,SLBP2 gene in conserved locus,1,0,1,3,histone RNA hairpin-binding protein pseudogene; histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2 pseudogene
+Lissotriton vulgaris,Amphibians,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein pseudogene; oocyte-specific histone RNA stem-loop-binding protein 2-like [1 exon]
+Bombina bombina,Amphibians,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Xenopus laevis,Amphibians,SLBP2 gene in conserved locus,2,0,2,0,
+Xenopus tropicalis,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Bufo bufo,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Aquarana catesbeiana,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Lithobates pipiens,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Rana temporaria,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Ascaphus truei,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Caretta caretta,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Chelonia mydas,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Lepidochelys kempii,Turtles,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chrysemys picta bellii,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Alligator mississippiensis,Crocodilians,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Crocodylus porosus,Crocodilians,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Sceloporus occidentalis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,1,oocyte-specific histone RNA stem-loop-binding protein 2-like
+Sceloporus undulatus,"Lizards, snakes, tuatara","locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Zootoca vivipara,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Heloderma suspectum,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Notechis scutatus,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Pseudonaja textilis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Crotalus viridis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Dromaius novaehollandiae,Birds: palaeognaths,SLBP2 gene in conserved locus,1,0,2,0,
+Rhea pennata,Birds: palaeognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Rhea americana,Birds: palaeognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Struthio camelus,Birds: palaeognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Anas platyrhynchos,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Anser anser,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Anser cygnoides,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Branta canadensis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Cygnus atratus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cygnus olor,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Oxyura jamaicensis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Apus apus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Chaetura pelagica,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Columba livia,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Falco peregrinus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Astur gentilis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Haliaeetus albicilla,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Numida meleagris,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Centrocercus urophasianus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Cyrtonyx montezumae,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Gallus gallus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Phasianus colchicus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Meleagris gallopavo,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Grus americana,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Gallinula chloropus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Serinus canaria,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Parus major,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Passer montanus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sturnus vulgaris,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Agelaius tricolor,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Phalacrocorax carbo,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Aptenodytes forsteri,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Aptenodytes patagonicus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pygoscelis adeliae,Birds: neognaths,SLBP2 gene in conserved locus,1,0,2,0,
+Calypte anna,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Ornithorhynchus anatinus,Monotremes,SLBP2 gene in conserved locus,1,0,1,0,
+Tachyglossus aculeatus,Monotremes,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Sminthopsis crassicaudata,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sarcophilus harrisii,Marsupials,SLBP2 gene in conserved locus,1,0,1,0,
+Notamacropus eugenii,Marsupials,SLBP2 gene in conserved locus,1,0,1,0,
+Trichosurus vulpecula,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Dasypus novemcinctus,Other mammals,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein pseudogene; histone RNA hairpin-binding protein-like
+Erinaceus europaeus,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Echinops telfairi,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Talpa europaea,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pteropus alecto,Bats,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein pseudogene
+Rousettus aegyptiacus,Bats,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like
+Artibeus jamaicensis,Bats,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Phyllostomus hastatus,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Desmodus rotundus,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Miniopterus schreibersii,Bats,"locus assembled, no SLBP-family gene annotated",0,0,0,1,oocyte-specific histone RNA stem-loop-binding protein 2-like
+Lemur catta,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Nycticebus coucang,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Callithrix jacchus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sapajus apella,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cercocebus atys,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Macaca fascicularis,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Macaca mulatta,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Macaca nemestrina,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Papio anubis,Primates,SLBP2 gene in conserved locus,1,0,1,0,
+Theropithecus gelada,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mandrillus leucophaeus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Symphalangus syndactylus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Gorilla gorilla gorilla,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pan paniscus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pan troglodytes,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pongo pygmaeus,Primates,SLBP2 gene in conserved locus,1,0,1,0,
+Pongo abelii,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Homo sapiens,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop histone mRNA binding protein pseudogene
+Canis lupus familiaris,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Vulpes vulpes,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Ursus americanus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Ursus arctos,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Ailuropoda melanoleuca,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Lutra lutra,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Meles meles,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Mustela lutreola,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Mustela putorius furo,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Crocuta crocuta,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Felis catus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Panthera leo,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Panthera onca,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Panthera pardus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Panthera tigris,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Puma concolor,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Zalophus californianus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Odobenus rosmarus divergens,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Halichoerus grypus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Leptonychotes weddellii,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Mirounga leonina,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Mirounga angustirostris,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Phoca vitulina,Carnivores,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Delphinus delphis,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Globicephala melas,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Orcinus orca,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like [1 exon]
+Stenella coeruleoalba,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Tursiops truncatus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Phocoena phocoena,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Delphinapterus leucas,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Physeter macrocephalus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Eschrichtius robustus,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Balaenoptera acutorostrata,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Balaenoptera borealis,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Balaenoptera physalus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Balaenoptera musculus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Loxodonta africana,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Equus asinus,Odd-toed ungulates,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Equus caballus,Odd-toed ungulates,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Equus przewalskii,Odd-toed ungulates,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Sus scrofa,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Camelus bactrianus,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Camelus dromedarius,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Cervus elaphus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Odocoileus virginianus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like [1 exon]
+Muntiacus reevesi,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Bos javanicus,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Bos taurus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Bos indicus,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Capra hircus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Ovis aries,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Manis javanica,Other mammals,SLBP2 gene in conserved locus,1,0,1,0,
+Ochotona princeps,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Lepus europaeus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Oryctolagus cuniculus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Marmota marmota marmota,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Marmota monax,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Spermophilus citellus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Urocitellus parryii,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Dipodomys ordii,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cricetulus griseus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,2,histone RNA hairpin-binding protein-like
+Mesocricetus auratus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Peromyscus leucopus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Meriones unguiculatus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Microtus pennsylvanicus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Mus caroli,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Mus musculus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mus pahari,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Rattus norvegicus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,2,"stem-loop binding protein, pseudogene 1; stem-loop binding protein, pseudogene 2"
+Rattus rattus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like
+Apodemus sylvaticus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Cavia porcellus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Octodon degus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Heterocephalus glaber,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,4,histone RNA hairpin-binding protein pseudogene
+Clarias gariepinus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Heteronotia binoei,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Melopsittacus undulatus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Micromys minutus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,3,histone RNA hairpin-binding protein-like
+Carcharodon carcharias,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Dicentrarchus labrax,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Monodelphis domestica,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Scomber japonicus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Scomber scombrus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Pelodiscus sinensis,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Eubalaena glacialis,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,2,histone RNA hairpin-binding protein [1 exon]; histone RNA hairpin-binding protein-like
+Lagenorhynchus albirostris,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like [1 exon]
+Kogia breviceps,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Molossus molossus,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Choloepus didactylus,Other mammals,SLBP2 gene in conserved locus,1,0,1,0,
+Saimiri boliviensis,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Erpetoichthys calabaricus,Non-teleost ray-finned fish,SLBP2 gene in conserved locus,1,0,1,0,
+Sardina pilchardus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Gobio gobio,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Micropterus salmoides,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Hoplias malabaricus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Limanda limanda,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Eretmochelys imbricata,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Lepidochelys olivacea,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Natator depressus,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Dermochelys coriacea,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Anolis carolinensis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Anas acuta,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Elephantulus edwardii,Other mammals,SLBP2 gene in conserved locus,1,0,1,0,
+Cyprinodon variegatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Solea senegalensis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Panthera uncia,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Martes martes,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Ursus maritimus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Eptesicus fuscus,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Neomonachus schauinslandi,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Vombatus ursinus,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chanos chanos,Teleost fish,locus not assessable,0,0,1,1,stem-loop binding protein 2
+Osmerus eperlanus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Bufo gargarizans,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Pyxicephalus adspersus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Netta rufina,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Buteo buteo,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Lagopus leucura,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Opisthocomus hoazin,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Coloeus monedula,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Haemorhous mexicanus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Fulmarus glacialis,Birds: neognaths,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Nothoprocta perdicaria,Birds: palaeognaths,SLBP2 gene in conserved locus,1,0,2,0,
+Bos grunniens,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Bos indicus x Bos taurus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Dama dama,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Vicugna pacos,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Microcebus murinus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Otolemur garnettii,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Sciurus carolinensis,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,3,histone RNA hairpin-binding protein-like; histone RNA hairpin-binding protein-like [1 exon]
+Oryzias melastigma,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Takifugu rubripes,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Trachemys scripta elegans,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Vipera berus,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Numenius arquata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Xiphophorus couchianus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Neolamprologus brichardi,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Perissodus microlepis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Acinonyx jubatus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Gambusia affinis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Dromiciops gliroides,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Mycteria americana,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Phaenicophaeus curvirostris,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Gymnogyps californianus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Alosa sapidissima,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Alosa pseudoharengus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,histone RNA hairpin-binding protein-like
+Callionymus lyra,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Morone saxatilis,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Chinchilla lanigera,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Capricornis sumatraensis,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Nyctereutes procyonoides,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Callorhinus ursinus,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Eumetopias jubatus,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Thamnophis elegans,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,2,0,
+Thamnophis sirtalis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Pezoporus wallicus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mchenga conophoros,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Mastomys coucha,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Larus argentatus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chiloscyllium plagiosum,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Trachurus trachurus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mustela nivalis,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Pelecanus crispus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Strix uralensis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mustela erminea,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Kryptolebias marmoratus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Prionailurus bengalensis,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Suricata suricatta,Carnivores,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Gavia stellata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Phaethon aethereus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Ovis canadensis,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Budorcas taxicolor,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Aotus nancymaae,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Fringilla coelebs,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Erithacus rubecula,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Abramis brama,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Phascolarctos cinereus,Marsupials,SLBP2 gene in conserved locus,1,0,1,0,
+Alligator sinensis,Crocodilians,SLBP2 gene in conserved locus,1,0,2,0,
+Onychomys torridus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Antechinus flavipes,Marsupials,SLBP2 gene in conserved locus,1,0,1,0,
+Anolis sagrei,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Chaetodon auriga,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Muscardinus avellanarius,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Aphelocoma coerulescens,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Agelaius phoeniceus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Monodon monoceros,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Lonchura striata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Melozone crissalis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Trematomus bernacchii,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Grus grus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Barbus barbus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,2,histone RNA hairpin-binding protein-like; stem-loop binding protein 2
+Phacochoerus africanus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Seriola dumerili,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Phocoena sinus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Sorex araneus,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Peromyscus eremicus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pygocentrus nattereri,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Colossoma macropomum,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Brienomyrus brachyistius,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hirundo rustica,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Ictidomys tridecemlineatus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Bison bison bison,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Rhinoderma darwinii,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Zosterops lateralis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Simochromis diagramma,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Monopterus albus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Zonotrichia albicollis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Melospiza georgiana,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Carettochelys insculpta,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Pelophylax lessonae,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Excalfactoria chinensis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Leopardus geoffroyi,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Oreochromis aureus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Psammomys obesus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Sylvia atricapilla,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Chelon labrosus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Mugil cephalus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Nyctibius grandis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Rutilus rutilus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Poecilia formosa,Teleost fish,SLBP2 gene in conserved locus,2,0,0,1,stem-loop histone mRNA binding protein
+Poecilia latipinna,Teleost fish,SLBP2 gene in conserved locus,1,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Poecilia mexicana,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Mesoplodon densirostris,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Hyperoodon ampullatus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Mesoplodon bidens,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Passer domesticus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Tamandua tetradactyla,Other mammals,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2 pseudogene
+Geospiza fortis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,3,0,
+Poecile atricapillus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Charadrius vociferus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Talpa occidentalis,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Myotis myotis,Bats,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Jaculus jaculus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,2,histone RNA hairpin-binding protein [1 exon]; histone RNA hairpin-binding protein-like [1 exon]
+Castor canadensis,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pseudorasbora parva,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Candoia aspera,"Lizards, snakes, tuatara","locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mesoplodon mirus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Pseudochaenichthys georgianus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,stem-loop histone mRNA binding protein
+Haliaeetus leucocephalus,Birds: neognaths,locus not assessable,0,0,1,0,
+Austrofundulus limnaeus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Ciconia boyciana,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Scophthalmus maximus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Trachypithecus francoisi,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Etheostoma spectabile,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Mesitornis unicolor,Birds: neognaths,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Cariama cristata,Birds: neognaths,locus not assessable,0,0,0,2,stem-loop histone mRNA binding protein; uncharacterized LOC104164357
+Eurypyga helias,Birds: neognaths,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Pristiophorus japonicus,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sciurus vulgaris,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like; histone RNA hairpin-binding protein-like [1 exon]
+Polypterus senegalus,Non-teleost ray-finned fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Cuculus canorus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Tyto alba,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Cottoperca gobio,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Lipophrys pholis,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Labrus bergylta,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Pholis gunnellus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Eleginops maclovinus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Eleutherodactylus coqui,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Acanthisitta chloris,Birds: neognaths,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Apaloderma vittatum,Birds: neognaths,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Colius striatus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Merops nubicus,Birds: neognaths,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Cetorhinus maximus,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Scardinius erythrophthalmus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Phoxinus phoxinus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Leuciscus leuciscus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Coregonus lavaretus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Myotis lucifugus,Bats,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Pipistrellus kuhlii,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Rhinolophus ferrumequinum,Bats,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like
+Saccopteryx bilineata,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Oryx dammah,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Taeniopygia guttata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Coregonus clupeaformis,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,2,oocyte-specific histone RNA stem-loop-binding protein 2; oocyte-specific histone RNA stem-loop-binding protein 2-like
+Ficedula albicollis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Chlorocebus sabaeus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Acomys russatus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Arvicanthis niloticus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Varanus komodoensis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Lynx canadensis,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Lynx rufus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Prionailurus viverrinus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Neofelis nebulosa,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Rhinopithecus bieti,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Rhinopithecus roxellana,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Taurulus bubalis,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Nomascus leucogenys,Primates,SLBP2 gene in conserved locus,1,0,1,0,
+Plecotus auritus,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Sorex fumeus,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Archocentrus centrarchus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Zeus faber,Teleost fish,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Anabas testudineus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Podarcis muralis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Lagopus muta,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Podarcis filfolensis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Podarcis melisellensis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Podarcis raffonei,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Podarcis tiliguerta,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Anarhichas minor,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Ictalurus furcatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Corvus kubaryi,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Moschus berezovskii,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Crocodylus siamensis,Crocodilians,SLBP2 gene in conserved locus,1,0,1,0,
+Canis aureus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Gasterosteus aculeatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Myxocyprinus asiaticus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,4,histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2-like
+Tiliqua scincoides,"Lizards, snakes, tuatara","locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Bos mutus,Even-toed ungulates and whales,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sebastes umbrosus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Ceratotherium simum simum,Odd-toed ungulates,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Podarcis pityusensis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Mauremys mutica,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Oncorhynchus tshawytscha,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein
+Scatophagus argus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Misgurnus anguillicaudatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Megalobrama amblycephala,Teleost fish,locus not assessable,0,0,1,0,
+Sinocyclocheilus grahami,Teleost fish,locus not assessable,0,0,0,3,histone RNA hairpin-binding protein-like; stem-loop binding protein 2
+Rissa tridactyla,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Scyliorhinus torazame,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Engystomops pustulosus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Lontra canadensis,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Callospermophilus lateralis,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,3,histone RNA hairpin-binding protein pseudogene
+Cyprinodon tularosa,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Mustela nigripes,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Rhinolophus hipposideros,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,3,histone RNA hairpin-binding protein-like; histone RNA hairpin-binding protein-like [1 exon]
+Diceros bicornis minor,Odd-toed ungulates,SLBP2 gene in conserved locus,1,0,1,0,
+Microtus ochrogaster,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Hypanus sabinus,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Lacerta agilis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Gadus macrocephalus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Acanthochromis polyacanthus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Amphiprion ocellaris,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hylobates moloch,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Micromesistius poutassou,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Vidua chalybeata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Emys orbicularis,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Pseudorca crassidens,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Conger conger,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Acomys minous,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Grampus griseus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Trachurus japonicus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Labeo rohita,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Molothrus aeneus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Molothrus ater,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Corvus brachyrhynchos,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Gobius niger,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Camarhynchus parvulus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Crotalus tigris,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Poromitra crassiceps,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Equus quagga,Odd-toed ungulates,SLBP2 gene in conserved locus,1,0,1,0,
+Rhinolophus sinicus,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,3,histone RNA hairpin-binding protein pseudogene; histone RNA hairpin-binding protein pseudogene [1 exon]
+Bubalus bubalis,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Phyllostomus discolor,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Solea solea,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Microchirus variegatus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,stem-loop histone mRNA binding protein
+Oncorhynchus masou masou,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Podarcis bocagei,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Podarcis gaigeae,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Paramisgurnus dabryanus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pimephales promelas,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Catharus ustulatus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Macrotis lagotis,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Dendrobates tinctorius,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Marmota flaviventris,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,0,
+Coturnix japonica,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Dipodomys merriami,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Tenrec ecaudatus,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Tinamus guttatus,Birds: palaeognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Gavialis gangeticus,Crocodilians,SLBP2 gene in conserved locus,1,0,2,0,
+Pituophis catenifer annectens,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Pantherophis guttatus,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Echiichthys vipera,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Hyaena hyaena,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Phaethon lepturus,Birds: neognaths,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Myotis daubentonii,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Elephas maximus indicus,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Brachyistius frenatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Embiotoca jacksoni,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Balearica regulorum gibbericeps,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Tetrao urogallus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Vanellus vanellus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Alexandromys fortis,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Carassius gibelio,Teleost fish,locus not assessable,0,0,0,2,oocyte-specific histone RNA stem-loop-binding protein 2; stem-loop histone mRNA binding protein
+Notothenia rossii,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pogona vitticeps,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Vipera ursinii,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Protobothrops mucrosquamatus,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Nothobranchius furzeri,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Dipodomys spectabilis,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Maylandia zebra,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Chelonoidis abingdonii,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Bucephala clangula,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Tympanuchus pallidicinctus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Hippocampus comes,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hippocampus guttulatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hippocampus zosterae,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Suncus etruscus,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Myotis brandtii,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Myotis nattereri,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Phodopus roborovskii,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Chaetodon trifascialis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Chelmon rostratus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Cygnus columbianus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cynocephalus volans,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,3,histone RNA hairpin-binding protein-like
+Ranitomeya imitator,Amphibians,SLBP2 gene in conserved locus,1,0,1,2,oocyte-specific histone RNA stem-loop-binding protein 2-like [1 exon]
+Phyllobates terribilis,Amphibians,SLBP2 gene in conserved locus,1,0,1,1,oocyte-specific histone RNA stem-loop-binding protein 2-like
+Caprimulgus europaeus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Strix aluco,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Microtus oregoni,Rodents and lagomorphs,locus not assessable,0,0,0,5,histone RNA hairpin-binding protein; histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2-like
+Mustelus asterias,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Scleropages formosus,Teleost fish,SLBP2 gene in conserved locus,2,0,1,0,
+Neopelma chrysocephalum,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Megalops cyprinoides,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Dryobates pubescens,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Lipotes vexillifer,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Siniperca chuatsi,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Larus michahellis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Falco rusticolus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Erythrolamprus reginae,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Tauraco erythrolophus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Nanorana parkeri,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Athene noctua,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Phalacrocorax aristotelis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Trichechus manatus latirostris,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cinclus cinclus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Nipponia nippon,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Cololabis saira,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Urocampus carinirostris,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Ochotona curzoniae,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Anser brachyrhynchus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pteropus vampyrus,Bats,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein pseudogene; histone RNA hairpin-binding protein-like
+Corvus hawaiiensis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Pungitius pungitius,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Barbatula barbatula,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Garra rufa,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chiloscyllium punctatum,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Hypomesus transpacificus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Podarcis erhardii,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Podarcis vaucheri,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Canis lupus baileyi,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Pteropus medius,Bats,SLBP2 gene in conserved locus,1,0,1,2,histone RNA hairpin-binding protein-like
+Manis pentadactyla,Other mammals,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like [1 exon]
+Condylura cristata,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pagrus major,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Paroedura picta,"Lizards, snakes, tuatara","locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Stegastes partitus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Ammodytes marinus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Gekko japonicus,"Lizards, snakes, tuatara","locus assembled, no SLBP-family gene annotated",0,0,0,1,stem-loop histone mRNA binding protein
+Halichoeres trimaculatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Micropterus dolomieu,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Furipterus horrens,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Falco naumanni,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Falco punctatus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Boleophthalmus pectinirostris,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Aulostomus chinensis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Dendropsophus ebraccatus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Xyrauchen texanus,Teleost fish,locus not assessable,0,0,0,3,histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2-like; stem-loop histone mRNA binding protein
+Genypterus blacodes,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Cyanistes caeruleus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Betta splendens,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pelmatolapia mariae,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Nerophis ophidion,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Myotis yumanensis,Bats,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Elgaria multicarinata webbii,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Plectropomus leopardus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Corythoichthys intestinalis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,2,histone RNA hairpin-binding protein-like; histone RNA hairpin-binding protein-like [1 exon]
+Doryrhamphus excisus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Dunckerocampus dactyliophorus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Entelurus aequoreus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Phyllopteryx taeniolatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Stigmatopora argus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,0,
+Stigmatopora nigra,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Syngnathus acus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Syngnathus floridae,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Syngnathus leptorhynchus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Syngnathus scovelli,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Syngnathus typhle,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Copadichromis virginalis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Diplotaxodon limnothrissa,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Empidonax traillii,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Centroberyx affinis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Centroberyx gerrardi,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Eucyclogobius newberryi,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hemiscyllium ocellatum,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Symphodus melops,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Echeneis naucrates,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Malurus melanocephalus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Tachysurus vachellii,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Silurus meridionalis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Buceros rhinoceros silvestris,Birds: neognaths,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Nestor notabilis,Birds: neognaths,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein-like; stem-loop histone mRNA binding protein
+Python bivittatus,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Streptopelia decaocto,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Siphateles boraxobius,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pseudopodoces humilis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Salarias fasciatus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Hypomesus nipponensis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Centropristis striata,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Engraulis encrasicolus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Chrysochloris asiatica,Other mammals,SLBP2 gene in conserved locus,1,0,1,1,stem-loop binding protein pseudogene
+Pollachius pollachius,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Hipposideros armiger,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,4,histone RNA hairpin-binding protein pseudogene
+Caloenas nicobarica,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Nesoenas mayeri,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chlamydotis macqueenii,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Anomalospiza imberbis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Vidua macroura,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Poeciliopsis prolifica,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Leptosomus discolor,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Egretta garzetta,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Aythya marila,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chamaea fasciata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Pelobates fuscus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Somniosus microcephalus,Cartilaginous fish,SLBP2 gene in conserved locus,1,0,1,0,
+Gracilinanus agilis,Marsupials,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sturnira hondurensis,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Athene cunicularia,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Rhinatrema bivittatum,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Blennius ocellaris,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Hippoglossus stenolepis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Sprattus sprattus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,histone RNA hairpin-binding protein-like
+Clangula hyemalis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Calidris pugnax,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Harpia harpyja,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Mastacembelus armatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Electrona antarctica,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Prinia subflava,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Girardinichthys multiradiatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,2,histone RNA hairpin-binding protein-like
+Parambassis ranga,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Melanerpes formicivorus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Lutjanus erythropterus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Heptranchias perlo,Cartilaginous fish,SLBP2 gene in conserved locus,1,0,1,0,
+Perognathus longimembris pacificus,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Fistularia commersonii,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Larimichthys crocea,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Enoplosus armatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Channa argus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Carassius carassius,Teleost fish,SLBP2 gene in conserved locus,1,0,0,2,histone RNA hairpin-binding protein-like
+Aythya ferina,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Aythya fuligula,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Odontesthes bonariensis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Pyrgilauda ruficollis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Aquila chrysaetos chrysaetos,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Raja brachyura,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Myotis davidii,Bats,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Anoplopoma fimbria,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Peromyscus maniculatus bairdii,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Psittacula echo,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Spea bombifrons,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Anomaloglossus baeobatrachus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Leptodactylus fuscus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Pterocles gutturalis,Birds: neognaths,locus not assessable,0,0,0,1,stem-loop histone mRNA binding protein
+Hippocampus bargibanti,Teleost fish,SLBP2 gene in conserved locus,1,0,2,0,
+Cheilinus undulatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Semicossyphus pulcher,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Antennarius striatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Cynoglossus semilaevis,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Tupaia belangeri chinensis,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Saccopteryx leptura,Bats,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Lissotriton helveticus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Zonotrichia leucophrys gambelii,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Platalea leucorodia,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Macaca thibetana thibetana,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Rhincodon typus,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mauremys reevesii,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Geotrypetes seraphini,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Rhineura floridana,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Carcharhinus amblyrhynchos,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Chionomys nivalis,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Synchiropus splendidus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Cebidichthys violaceus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Alosa alosa,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Antrostomus carolinensis,Birds: neognaths,locus not assessable,0,0,0,2,histone RNA hairpin-binding protein; stem-loop histone mRNA binding protein
+Sander lucioperca,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Sander vitreus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Gopherus flavomarginatus,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Canis lupus dingo,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Aulonocara stuartgranti,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Miniopterus natalensis,Bats,SLBP2 gene in conserved locus,1,0,1,1,oocyte-specific histone RNA stem-loop-binding protein 2-like
+Epinephelus fuscoguttatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Chiroxiphia lanceolata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Denticeps clupeoides,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Epinephelus moara,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Syngnathoides biaculeatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pundamilia nyererei,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Nelusetta ayraudi,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Rhamphochromis longiceps,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Clinocottus analis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Sinocyclocheilus rhinocerous,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,2,histone RNA hairpin-binding protein-like; oocyte-specific histone RNA stem-loop-binding protein 2-like
+Apteryx rowi,Birds: palaeognaths,SLBP2 gene in conserved locus,1,0,2,0,
+Neopsephotus bourkii,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Epinephelus lanceolatus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Pangasianodon hypophthalmus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Lepidothrix coronata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,1,histone RNA hairpin-binding protein-like
+Crinia signifera,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Hyla sarda,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Manacus vitellinus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Colobus angolensis palliatus,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Hemibagrus wyckioides,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Falco biarmicus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Falco cherrug,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Leuresthes tenuis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Onychostruthus taczanowskii,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Onychostoma macrolepis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Patagioenas fasciata,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Sphaeramia orbicularis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Propithecus coquereli,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Staurois parvus,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Amblyraja radiata,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Thalassophryne amazonica,Teleost fish,locus not assessable,0,0,0,1,histone RNA hairpin-binding protein-like [1 exon]
+Enhydra lutris kenyoni,Carnivores,locus not assessable,0,0,1,1,oocyte-specific histone RNA stem-loop-binding protein 2-like
+Sebastes fasciatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pezoporus occidentalis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Periophthalmus magnuspinnatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pipistrellus hanaki,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Brachionichthys hirsutus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,2,histone RNA hairpin-binding protein-like
+Manacus candei,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Corapipo altera,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Pseudopipra pipra,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Etheostoma cragini,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Camelus ferus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Neolamprologus multifasciatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Eutrigla gurnardus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Anarrhichthys ocellatus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,stem-loop binding protein 2; stem-loop histone mRNA binding protein
+Takifugu flavidus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Giraffa tippelskirchi,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Gouania willdenowi,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,1,stem-loop binding protein 2
+Neoarius graeffei,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Nansenia antarctica,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Protomyctophum bolini,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,stem-loop histone mRNA binding protein
+Trachinotus anak,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Argentina silus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Telmatherina bonti,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Myodes glareolus,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Nematolebias whitei,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Neogale vison,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Rhamphochromis sp. 'chilingali',Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Euleptes europaea,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Heliangelus exortis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Nannobrachium achirus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,stem-loop histone mRNA binding protein
+Borostomias antarcticus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Myiozetetes cayanensis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Eublepharis macularius,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Galeopterus variegatus,Other mammals,SLBP2 gene in conserved locus,1,0,1,0,
+Pogoniulus pusillus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Ranitomeya variabilis,Amphibians,SLBP2 gene in conserved locus,1,0,1,1,oocyte-specific histone RNA stem-loop-binding protein 2 pseudogene
+Oncorhynchus clarkii lewisi,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein
+Grammomys surdaster,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Vulpes lagopus,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Pseudophryne corroboree,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Ahaetulla prasina,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Labrus mixtus,Teleost fish,SLBP2 gene in conserved locus,1,0,0,0,
+Nerophis lumbriciformis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Peromyscus californicus insignis,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Lepisosteus platostomus,Non-teleost ray-finned fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hippopotamus amphibius kiboko,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Myripristis murdjan,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like [1 exon]
+Piliocolobus tephrosceles,Primates,SLBP2 gene in conserved locus,1,0,1,0,
+Vanacampus margaritifer,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Idiotropiscis lumnitzeri,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Pipra filicauda,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Podarcis liolepis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Rhinoraja longicauda,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Hippichthys cyanospilos,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Lathamus discolor,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Pristis pectinata,Cartilaginous fish,SLBP2 gene in conserved locus,1,0,1,0,
+Phycodurus eques,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Brachyhypopomus gauderio,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Mobula hypostoma,Cartilaginous fish,SLBP2 gene in conserved locus,1,0,1,0,
+Hyperolius riggenbachi,Amphibians,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Eulemur rufifrons,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein-like
+Hemicordylus capensis,"Lizards, snakes, tuatara","locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Fukomys damarensis,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Pezoporus flaviventris,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Salminus brasiliensis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Corvus cornix cornix,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Sphaerodactylus townsendi,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Silurus aristotelis,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Chanodichthys erythropterus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Toxotes jaculatrix,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Gymnoscopelus braueri,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,oocyte-specific histone RNA stem-loop-binding protein 2-like; stem-loop histone mRNA binding protein
+Notolepis coatsorum,Teleost fish,locus not assessable,0,0,2,0,
+Triplophysa rosa,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Indicator indicator,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Nannospalax galili,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,3,histone RNA hairpin-binding protein pseudogene; histone RNA hairpin-binding protein-like
+Gadus chalcogrammus,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,0,
+Arvicola amphibius,Rodents and lagomorphs,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Festucalex cinctus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Gymnoscopelus microlampas,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,2,oocyte-specific histone RNA stem-loop-binding protein 2-like; stem-loop histone mRNA binding protein
+Melanostigma gelatinosum,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Protomyctophum parallelum,Teleost fish,"locus assembled, no SLBP-family gene annotated",0,0,0,1,stem-loop histone mRNA binding protein
+Motacilla alba alba,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Leptonotus elevatus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Emydura macquarii macquarii,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Danio aesculapii,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Chroicocephalus ridibundus,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Corvus moneduloides,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Notolabrus celidotus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Orycteropus afer afer,Other mammals,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Tachysurus fulvidraco,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Melanotaenia boesemani,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Calonectris borealis,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Podarcis cretensis,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Narcine bancroftii,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Microcaecilia unicolor,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Lichenostomus cassidix,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cervus canadensis,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Triplophysa dalaica,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Puntigrus tetrazona,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Sinocyclocheilus anshuiensis,Teleost fish,locus not assessable,0,0,1,2,histone RNA hairpin-binding protein-like
+Herpailurus yagouaroundi,Carnivores,SLBP2 gene in conserved locus,1,0,1,0,
+Paramormyrops kingsleyae,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Neophocaena asiaeorientalis asiaeorientalis,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Gopherus evgoodei,Turtles,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Seriola lalandi dorsalis,Teleost fish,SLBP2 gene in conserved locus,1,0,0,2,histone RNA hairpin-binding protein-like
+Carlito syrichta,Primates,"locus assembled, no SLBP-family gene annotated",0,0,1,1,histone RNA hairpin-binding protein pseudogene
+Pteronotus mesoamericanus,Bats,SLBP2 gene in conserved locus,1,0,1,0,
+Filicampus tigris,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Melospiza melodia melodia,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mobula birostris,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Natrix helvetica,"Lizards, snakes, tuatara",SLBP2 gene in conserved locus,1,0,1,0,
+Pseudoliparis swirei,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Trichomycterus rosablanca,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Strigops habroptila,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Lampris incognitus,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Terrapene triunguis,Turtles,SLBP2 gene in conserved locus,1,0,0,0,
+Salvelinus sp. IW2-2015,Teleost fish,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein
+Apteryx mantelli,Birds: palaeognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Hemitrygon akajei,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Cebus imitator,Primates,"locus assembled, no SLBP-family gene annotated",0,0,0,0,
+Balaenoptera ricei,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Ammospiza nelsoni,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,2,0,
+Ammospiza caudacuta,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Seriola aureovittata,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Oenanthe melanoleuca,Birds: neognaths,locus not assessable,0,0,2,0,
+Amia ocellicauda,Non-teleost ray-finned fish,SLBP2 gene in conserved locus,1,0,1,0,
+Malaclemys terrapin pileata,Turtles,SLBP2 gene in conserved locus,1,0,1,0,
+Rhinichthys klamathensis goyatoka,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Petaurus breviceps papuanus,Marsupials,SLBP2 gene in conserved locus,1,0,1,0,
+Taudactylus pleione,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Stegostoma tigrinum,Cartilaginous fish,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Mixophyes fleayi,Amphibians,SLBP2 gene in conserved locus,1,0,1,0,
+Bubalus kerabau,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,0,
+Pempheris klunzingeri,Teleost fish,SLBP2 gene in conserved locus,1,0,1,0,
+Cnephaeus nilssonii,Bats,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Leucopleurus acutus,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein-like
+Aethalodelphis obliquidens,Even-toed ungulates and whales,SLBP2 gene in conserved locus,1,0,1,1,histone RNA hairpin-binding protein pseudogene
+Pithys albifrons albifrons,Birds: neognaths,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
+Aulonocara sp. 'chitande type north' Nkhata Bay,Teleost fish,SLBP2 gene in conserved locus,1,0,0,1,stem-loop histone mRNA binding protein
+Megascapheus bottae,Rodents and lagomorphs,"locus assembled, no SLBP-family gene annotated",0,0,1,0,
