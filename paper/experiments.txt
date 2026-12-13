@@ -1,0 +1,48 @@
+Proteins (collaborator would express and purify these; you supply the sequences)
+
+SLBP2 from a species that retains it. Cattle is the natural choice because of the existing oocyte data; emu or a palaeognath gives you the bird comparison.
+SLBP from the same species, as the competitor and positive control. The RNA-binding domain alone is commonly used and is easier to make than the full protein.
+Variants: SLBP2 with the neognath arginine-to-cysteine change in the second motif, and a primate-type version with the motifs replaced.
+A binding-dead control: a mutation in a known contact residue.
+
+RNA
+
+A short synthetic histone stem-loop with a few flanking nucleotides, labelled for detection.
+A mutant stem-loop that SLBP does not bind (for example with the contact positions changed or the stem disrupted), as the specificity control.
+
+Readout
+
+A gel-shift assay for yes/no binding and for competition (fixed RNA, one protein held constant, the other titrated).
+If you want affinities, a quantitative method such as fluorescence anisotropy or filter binding. Relative affinity of SLBP2 against SLBP is the number the competitor model depends on.
+
+What you bring
+
+The sequences and the choice of variants, from your alignments. This is the part only you have.
+A clear prediction for each construct, written down beforehand.
+What it would and would not show
+
+It would show whether SLBP2 can bind and compete in a tube, and whether the neognath and primate changes are inactivating. It would not show that competition happens in an oocyte, where the outcome depends on the real concentrations and locations of both proteins, and bovine SLBP2 is reported to be nuclear.
+
+One known compl­ication worth flagging to any collaborator: SLBP's RNA-binding domain needs a phosphorylated threonine near its C-terminus for full binding, so expression and modification state matter. Whether mammalian SLBP2 has the equivalent requirement, I don't know.
+
+I can pull the exact sequences and design the construct list from our alignments whenever you want it.
+
+Synthetic RNA oligos, labelled, maybe €150–400 each. You would want two or three (wild-type stem-loop, a non-binding mutant, possibly a chytrid version).
+Gene synthesis for each protein construct, perhaps €150–300 for a short coding sequence. With cattle SLBP2, cattle SLBP, the R→C variant and a primate-type variant, that is four to six constructs.
+Expression and purification consumables, a few hundred euro per protein if it behaves in E. coli.
+Gels, buffers, imaging: minor.
+
+One in vitro binding collaboration that serves both stories
+
+Why this one: a single set of gel-shift assays answers two questions at once.
+
+Does chytrid SLBP bind the chytrid histone stem-loop?
+Does the short mammalian SLBP2 bind the stem-loop and displace SLBP, and does the neognath arginine-to-cysteine change abolish binding?
+
+The second is the first real test of your competitor model, and it needs no oocytes.
+
+Later, or only if the first two go well
+SLBP2 in oocytes (transcript, protein, localisation across maturation). Rozenn Dalbiès-Tran is the obvious person, but approaching her means telling the group who published first exactly what you are doing, which you were wary of. A nearer option is the bovine oocyte and embryo groups at UCD (Pat Lonergan, Trudee Fair). I'd hold this until the manuscript is submitted.
+Rescue in zebrafish. The slbp2 knockout exists (He et al. 2018, Jian-Fang Gui's lab). Asking whether cattle SLBP2 or a neognath-type variant rescues it would be a clean functional test, but it is a larger commitment with a group you have no link to.
+SLBP knockout in Spizellomyces. Informative, but slow, and only worth it once the 3′ end mapping shows what to look for.
+The GLD2-like enzyme. Lowest priority. It only matters if the mapping confirms polyadenylated stem-loop transcripts
